@@ -1,7 +1,7 @@
 # nitesharma.github.io
 
-Portfolio site. Static HTML and CSS — served by GitHub Pages straight from
-`main`. No build step, no JavaScript, no third-party requests.
+Portfolio site for Nitesh Sharma. Static HTML and CSS, served by GitHub Pages
+straight from `main`. No build step, no JavaScript, no third-party requests.
 
 ## Files
 
@@ -11,28 +11,13 @@ Portfolio site. Static HTML and CSS — served by GitHub Pages straight from
 - `fonts/` — Darker Grotesque and JetBrains Mono, woff2, latin + latin-ext
 - `favicon.svg` — NS mark
 
-## Design
-
-Direction: **brutalism**, built on OpenDesign's `design-systems/brutalism`
-package — primary `#DD614C`, text `#111827`, Darker Grotesque for display,
-JetBrains Mono for labels, 3px rules, numbered sections, sharp corners.
-
-Typefaces are self-hosted on purpose. The page makes no request to
-`fonts.googleapis.com` or `fonts.gstatic.com`, so no visitor's IP is handed to
-a third party just to render two typefaces. The latin/latin-ext `unicode-range`
-declarations are preserved so the browser picks the right subset per glyph.
-
 ## Editing
 
-The page is authored as a variation and generated, so the two stay in sync:
+Edit `index.html` and `styles.css` directly and push to `main`; GitHub Pages
+redeploys in a minute or two.
 
-```sh
-python3 scripts/build_site.py       # variations/d-brutalist.html -> site/
-python3 scripts/fetch_fonts.py site # re-download the self-hosted woff2 files
-```
-
-One-off tweaks are fine to make directly in `styles.css`; a change that belongs
-in the design itself should go into the variation and be rebuilt.
+Typefaces are self-hosted on purpose: the page makes no request to Google
+Fonts, so no visitor's IP is handed to a third party just to render text.
 
 ## History
 
