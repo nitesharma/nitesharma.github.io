@@ -492,6 +492,15 @@ section {
   letter-spacing: -0.01em;
 }
 
+.wrow .name a {
+  color: inherit;
+  border-bottom: 2px solid var(--accent);
+}
+
+.wrow .name a:hover {
+  color: var(--accent);
+}
+
 .wrow .desc {
   font-size: 13.5px;
   color: #CCCCCC;
@@ -724,5 +733,17 @@ footer p {
 
   .langcell:nth-child(2n) {
     border-right: 0;
+  }
+
+  .bar nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    border-top: 1px solid var(--border);
+  }
+
+  .bar nav a {
+    padding: 12px 14px;
+    white-space: nowrap;
   }
 }
